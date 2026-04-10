@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import './Card.css';
+import './Card.css'; 
 
 // import { AnimateSharedLayout } from 'framer-motion'
 import { motion, LayoutGroup } from 'framer-motion'
