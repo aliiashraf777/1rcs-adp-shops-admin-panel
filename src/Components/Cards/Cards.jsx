@@ -1,7 +1,7 @@
 import { cardsData } from '../../data/data';
 import Card from '../Card/Card';
 import './Cards.css';
-
+ 
 const Cards = () => {
     return (
         <div className='cards'>
