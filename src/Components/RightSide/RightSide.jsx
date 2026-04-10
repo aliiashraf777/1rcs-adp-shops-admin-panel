@@ -1,7 +1,7 @@
 import CustomerReviews from '../CustomerReviews/CustomerReviews';
 import Updates from '../Updates/Updates';
 import './RightSide.css';
-
+ 
 const RightSide = () => {
     return (
         <div className='right-side'>
