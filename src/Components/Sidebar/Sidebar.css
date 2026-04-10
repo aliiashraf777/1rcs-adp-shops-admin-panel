@@ -1,0 +1,141 @@
+.sidebar-menuI {
+    display: none;
+}
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    padding-top: 4rem;
+    transition: all 0.3s ease;
+    height: 100%;
+}
+
+.sidebar__logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    column-gap: 1rem;
+
+    font-weight: bold;
+    font-size: 2.2rem;
+    height: 5rem;
+    height: 4%;
+}
+
+.sidebar__logo:hover {
+    cursor: pointer;
+}
+
+.sidebar__logo img {
+    width: 4rem;
+    height: 4rem;
+    transition: transform 0.1s ease;
+}
+
+.sidebar__logo:hover img {
+    transform: scale(1.03);
+    cursor: pointer;
+}
+
+.sidebar__logo>p>span {
+    color: var(--pink);
+}
+
+
+/* sidebar-menu */
+.sidebar__menu {
+    margin-top: 6.4rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    flex: 1;
+}
+
+.sidebar__menu-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+
+    height: 4rem;
+    font-size: 14px;
+    border-radius: 0.7rem;
+    margin-left: 2rem;
+    position: relative;
+    transition: all 0.3s ease;
+    border: 1px solid transparent;
+}
+
+.sidebar__menu-item:hover {
+    cursor: pointer;
+    border: 1px solid var(--activeItem);
+    /* color: var(--activeItem); */
+}
+
+.active {
+    background: var(--activeItem);
+    margin-left: 0;
+}
+
+.active::before {
+    content: '';
+    width: 8px;
+    height: 100%;
+    background: var(--pink);
+    margin-right: calc(1rem - 8px);
+}
+
+.sidebar__menu-item:last-child {
+    margin-top: auto;
+    /* position: absolute;
+    bottom: 3.5rem; */
+    width: 100%;
+    margin-bottom: 3rem;
+}
+
+@media screen and (max-width: 1200px) {
+
+    /* .sidebar__logo img {
+        width: 2.5rem;
+        height: 2.5rem;
+    } */
+
+    .sidebar__logo p {
+        display: none;
+    }
+
+    .sidebar__menu-item__text {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .sidebar {
+        /* display: none; */
+        /* position: relative; */
+        position: fixed;
+        z-index: 9;
+        background-color: #ffe0e0;
+        width: 55%;
+        padding-right: 1.6rem;
+        height: 100%;
+    }
+
+    .sidebar__logo p {
+        display: block;
+    }
+
+    .sidebar__menu-item__text {
+        display: block;
+    }
+
+    .sidebar-menuI {
+        display: flex;
+        position: fixed;
+        top: 3.2rem;
+        z-index: 9;
+        background: #ffe0e0;
+        padding: 10px;
+        border-radius: 10px;
+    }
+}

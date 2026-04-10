@@ -1,0 +1,27 @@
+.main-dash {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    justify-content: space-evenly;
+    /* border: 1px solid salmon; */
+    max-width: 100%;
+    min-width: 0;
+}
+
+.main-dash h1 {
+    margin-bottom: 1rem;
+}
+
+@media screen and (max-width: 1200px) {
+    .main-dash {
+        justify-content: flex-start;
+        margin-top: 3.2rem;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .main-dash {
+        align-items: center;
+        padding: 1rem;
+    }
+}

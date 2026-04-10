@@ -1,0 +1,32 @@
+.updates {
+    /* width: 85%; */
+    flex: 1 1 auto;
+    min-width: 0;
+    background: white;
+    border-radius: 0.7rem;
+    padding: 1.6rem;
+    
+    display: flex;
+    flex-direction: column;
+    gap: 1.6rem;
+    font-size: 13px;
+}
+
+.updates-box {
+    display: flex;
+    gap: 0.8rem;
+}
+
+.updates-box>img {
+    width: 5rem;
+    height: 5rem;
+}
+
+/* .updates-box__notice-info:nth-child(1) { */
+.updates-box__notice-info span:nth-child(1) {
+    font-weight: bold;
+}
+
+.updates-box__notice-info {
+    margin-bottom: 0.6rem;
+}

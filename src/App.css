@@ -1,0 +1,61 @@
+.App {
+  background: linear-gradient(106.37deg,
+      #ffe1bc 29.63%,
+      #ffcfd1 51.55%,
+      #f3c6f1 90.85%);
+  height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.AppGlass {
+  display: grid;
+  height: 97%;
+  width: 97%;
+  border-radius: 2rem;
+  background-color: var(--glass);
+  overflow: hidden;
+  /* overflow-x: auto; */
+
+  /* grid-template-columns: 11rem auto 20rem;
+  grid-template-columns: 17.5rem auto; */
+  grid-template-columns: 17.5rem auto 32rem;
+  gap: 20px;
+  /* padding: 1rem; */
+}
+
+.appGlass__grid {
+  display: grid;
+  grid-template-columns: auto 32rem;
+  gap: 2rem;
+}
+
+
+/* @media screen and (max-width: 992px) { */
+@media screen and (max-width: 1200px) {
+  .AppGlass {
+    grid-template-columns: 10% 50% auto;
+    overflow-y: scroll;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .AppGlass {
+    /* grid-template-columns: 10% 100% 100%; */
+    /* grid-template-columns: 10% 1fr 1fr; */
+    /* grid-template-columns: repeat(1, 1fr);
+    grid-template-columns: 10% auto; */
+    grid-template-columns: 1fr;
+  }
+
+  .AppGlass::-webkit-scrollbar {
+    display: none;
+  }
+
+  .appGlass__grid {
+    /* grid-template-columns: repeat(1, 75%); */
+    grid-template-columns: 1fr;
+  }
+}

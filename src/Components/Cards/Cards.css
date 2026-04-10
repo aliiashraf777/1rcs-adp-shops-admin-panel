@@ -1,0 +1,30 @@
+.cards {
+    max-width: 100%;
+    width: 100%;
+    /* flex: 1 1 auto; */
+    /* flex: 1; */
+    /* min-width: fit-content; */
+    /* min-width: 0; */
+    display: flex;
+    gap: 10px;
+}
+
+.card__wrap {
+    /* width: 100%; */
+    /* flex: 1 1 auto; */
+    flex: 1;
+}
+
+@media screen and (max-width: 1200px) {
+    .cards {
+        /* width: 100%; */
+        flex-direction: column;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .cards {
+        /* width: 100%; */
+        /* width: calc(100% - 4rem); */
+    }
+}
