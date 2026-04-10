@@ -1,6 +1,6 @@
 import './CustomerReviews.css';
 import Chart from 'react-apexcharts';
-
+ 
 const CustomerReviews = () => {
 
     const data = {
