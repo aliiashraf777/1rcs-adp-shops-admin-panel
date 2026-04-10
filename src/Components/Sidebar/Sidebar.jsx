@@ -4,7 +4,7 @@ import { sidebarData } from '../../data/data';
 import { UilSignOutAlt, UilBars } from '@iconscout/react-unicons';
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-
+ 
 const Sidebar = () => {
 
     const [itemSelected, setItemSelected] = useState(0);
