@@ -57,8 +57,8 @@ It focuses on usability, performance, and scalable admin management for shop-bas
 src/
 ├── assets/
 ├── components/
-├── pages/
 ├── utils/
+├── data/
 └── App.jsx
 ```
 
